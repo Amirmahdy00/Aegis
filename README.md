@@ -18,13 +18,19 @@ Aegis is an Android digital-wellbeing companion designed to help you stay focuse
 
 Discover Aegis through our launch creatives.
 
-| Launch post | Feature carousel | Promo video |
+### Campaign images
+
+| شروع آگاهانه | انتخاب با توست | نگاهی به Aegis |
 |---|---|---|
-| [![Open Aegis launch post](https://img.shields.io/badge/Instagram-Launch%20Post-8A3FFC?style=for-the-badge&logo=instagram&logoColor=white)](https://www.canva.com/d/AY4kYAnp-PTpeVK) | [![Open Aegis feature carousel](https://img.shields.io/badge/Instagram-3--Slide%20Carousel-8A3FFC?style=for-the-badge&logo=instagram&logoColor=white)](https://www.canva.com/d/1u_kCoaQUS9YWCp) | [![Watch Aegis promo](https://img.shields.io/badge/Watch-Promo%20Video-8A3FFC?style=for-the-badge&logo=youtube&logoColor=white)](https://www.canva.com/V/VAHdvYpe85c) |
+| ![شروع آگاهانه](./marketing/شروع%20آگاهانه.png) | ![انتخاب با توست](./marketing/انتخاب%20با%20توست.png) | ![نگاهی به Aegis](./marketing/نگاهی%20به%20Aegis.png) |
+
+### Promotional video
+
+[▶ Watch the Aegis promotional video directly on GitHub](./marketing/uri_ifs___V_WrmDcx6Kqs4s04dSh9vIDcafrcukkiJCeUosHKNMXcE.mp4)
 
 [Explore all campaign materials](./marketing/README.md)
 
-> These are hosted Canva previews/editable designs. Please review the Persian copy and the app screenshots before reposting. The supplied screenshots show version 4.1; they should not be mistaken for screenshots of a newer release.
+> Campaign images and the MP4 video are stored in this repository. No Canva account is required to view them. The supplied app screenshots show version 4.1; do not mistake them for screenshots of a newer release.
 
 ---
 
@@ -70,7 +76,7 @@ Aegis does not promise perfect detection or uninterrupted protection. No automat
 
 ## Campaign materials
 
-See the [Aegis campaign asset index](./marketing/README.md) for the promotional post, feature carousel, and video. Editable designs are hosted in Canva; their review status and version notes are documented there.
+See the [Aegis campaign asset index](./marketing/README.md) for the three campaign images and promotional video. The exported media files are stored directly in this repository; no Canva sign-in is needed to view them.
 
 ## Support
 
