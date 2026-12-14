@@ -46,6 +46,10 @@ The public project page is being prepared. Official installation information and
 
 **Please avoid downloading APK files from unofficial sources.**
 
+## Campaign materials
+
+See the [Aegis campaign asset index](./marketing/README.md) for the promotional post, feature carousel, and video. Editable designs are hosted in Canva; their review status and version notes are documented there.
+
 ## Support
 
 Found a problem or have an idea? Open a [GitHub Issue](https://github.com/Amirmahdy00/Aegis/issues).
