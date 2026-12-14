@@ -38,6 +38,16 @@ Discover Aegis through our launch creatives.
 
 ---
 
+## Search keywords
+
+Aegis is an **Android focus app** and **digital wellbeing app** for people looking for practical tools to manage app usage, reduce distractions, and build healthier phone habits.
+
+**English keywords:** Aegis Android app, Android app blocker, app blocker, focus app, productivity app, digital wellbeing, digital wellness, screen time management, distraction blocker, phone usage control, app usage management, personal digital boundaries, mindful smartphone use, content filtering, adult content protection.
+
+**کلیدواژه‌های فارسی:** ایجیس، برنامه ایجیس، دانلود ایجیس، برنامه اندروید، مسدود کننده برنامه، بلاکر برنامه، مدیریت زمان استفاده از گوشی، کنترل استفاده از موبایل، افزایش تمرکز، برنامه تمرکز، سلامت دیجیتال، کاهش حواس‌پرتی، مدیریت برنامه‌های اندروید، محدودیت استفاده از برنامه‌ها، فیلتر محتوای نامناسب، محافظت در برابر محتوای بزرگسالان.
+
+These terms describe the product category and intended use; they are not a guarantee of perfect blocking or detection.
+
 ## What is Aegis?
 
 Your phone should work for you—not the other way around.
