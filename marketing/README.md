@@ -1,44 +1,42 @@
 # Aegis — Campaign Assets
 
-This folder is the public index for the Aegis launch campaign.
+All campaign media below is stored directly in this public GitHub repository. You can view the images here and open the video on GitHub without signing in to Canva.
 
-The editable creative files are hosted in Canva. The links below open the corresponding Canva projects; they are not copies of exported media files stored in this GitHub repository.
+## Instagram campaign images
 
-## Official download
+### 1. شروع آگاهانه
 
-Latest version: **4.6.3**
+![Aegis campaign — شروع آگاهانه](./شروع%20آگاهانه.png)
 
-[Download Aegis 4.6.3 (APK)](https://github.com/Amirmahdy00/GuardBlocker1/releases/download/4.6.3/app-release.apk) · [Release notes](https://github.com/Amirmahdy00/GuardBlocker1/releases/tag/4.6.3)
+### 2. انتخاب با توست
 
-**Access note:** This APK is hosted in the private GuardBlocker1 repository. Public visitors may not be able to download it. Upload the APK as a release asset in this public Aegis repository before advertising it as a public download.
+![Aegis campaign — انتخاب با توست](./انتخاب%20با%20توست.png)
 
-## Campaign assets
+### 3. نگاهی به Aegis
 
-| Asset | Format | Canva link | Status |
-|---|---|---|---|
-| Launch post | Instagram portrait, 1080 × 1350 | [Open design](https://www.canva.com/d/AY4kYAnp-PTpeVK) | Draft — review Persian text and screenshots before publishing |
-| Feature carousel | 3 Instagram portrait pages, 1080 × 1350 | [Open design](https://www.canva.com/d/1u_kCoaQUS9YWCp) | Draft — review all pages before publishing |
-| Promotional video | Vertical 9:16, 15 seconds, 768p | [Watch video](https://www.canva.com/V/VAHdvYpe85c?utm_source=OC-AaBlKrqBJJNF&utm_medium=referral&utm_campaign=agent_connector_create_video_asset_opened&utm_term=84b3645e-e2c5-4860-9cf0-5b7d02f183a2) | Generated — visual, narration and timing still need human review |
-| Instagram Story | Vertical 9:16 | Not available yet | Not completed |
+![Aegis campaign — نگاهی به Aegis](./نگاهی%20به%20Aegis.png)
 
-## Important publishing checks
+## Promotional video
 
-- The supplied app screenshots visibly show version **4.1**. Do not present them as screenshots of a newer release unless updated screenshots are captured.
-- Confirm the current public APK release and installation instructions before adding a download CTA.
-- Review Persian spelling, right-to-left layout, narration pronunciation, music levels, and the final video render.
-- Do not claim perfect detection, guaranteed protection, or unsupported capabilities.
-- Do not publish private source code, signing keys, credentials, or internal implementation details in campaign materials.
+[▶ Watch the Aegis promotional video on GitHub](./uri_ifs___V_WrmDcx6Kqs4s04dSh9vIDcafrcukkiJCeUosHKNMXcE.mp4)
 
-## Brand direction
+The MP4 is stored in this repository. Open the link above to view or download it.
 
-- Visual identity: near-black charcoal, deep violet and bright purple, white typography, restrained green status accents.
-- Tone: calm, confident, clear, and respectful of user choice.
-- Core message: **Your space. Your choices. Your focus.**
+## Official app download
 
-## Language
+Latest version listed: **4.6.3**
 
-Campaign copy is primarily Persian (Farsi), for Persian-speaking Android users.
+[Open Aegis download information](../DOWNLOAD.md) · [Release notes](https://github.com/Amirmahdy00/GuardBlocker1/releases/tag/4.6.3)
+
+> Note: The APK is still hosted in the private GuardBlocker1 repository. Public visitors may not be able to download it. Do not treat the release link as a public download until the APK is also published in this repository.
+
+## Publishing notes
+
+- The supplied app screenshots show version **4.1**; do not describe them as screenshots of a newer version.
+- Review Persian copy, spelling, and visual details before reposting.
+- Do not claim perfect detection or guaranteed protection.
+- Do not publish private source code, signing keys, credentials, or internal implementation details.
 
 ---
 
-Aegis · Official campaign asset index
+Aegis · Official campaign assets
