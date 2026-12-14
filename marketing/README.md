@@ -4,6 +4,14 @@ This folder is the public index for the Aegis launch campaign.
 
 The editable creative files are hosted in Canva. The links below open the corresponding Canva projects; they are not copies of exported media files stored in this GitHub repository.
 
+## Official download
+
+Latest version: **4.6.3**
+
+[Download Aegis 4.6.3 (APK)](https://github.com/Amirmahdy00/GuardBlocker1/releases/download/4.6.3/app-release.apk) · [Release notes](https://github.com/Amirmahdy00/GuardBlocker1/releases/tag/4.6.3)
+
+**Access note:** This APK is hosted in the private GuardBlocker1 repository. Public visitors may not be able to download it. Upload the APK as a release asset in this public Aegis repository before advertising it as a public download.
+
 ## Campaign assets
 
 | Asset | Format | Canva link | Status |
