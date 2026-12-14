@@ -8,7 +8,25 @@
 
 Aegis is an Android digital-wellbeing companion designed to help you stay focused, set personal boundaries, and make your everyday app experience more intentional.
 
-[Get Aegis](#get-aegis) · [Features](#what-aegis-offers) · [Support](#support)
+[Get Aegis](#get-aegis) · [Features](#what-aegis-offers) · [Campaign](#meet-aegis) · [Support](#support)
+
+</div>
+
+---
+
+## Meet Aegis
+
+Discover Aegis through our launch creatives.
+
+| Launch post | Feature carousel | Promo video |
+|---|---|---|
+| [![Open Aegis launch post](https://img.shields.io/badge/Instagram-Launch%20Post-8A3FFC?style=for-the-badge&logo=instagram&logoColor=white)](https://www.canva.com/d/AY4kYAnp-PTpeVK) | [![Open Aegis feature carousel](https://img.shields.io/badge/Instagram-3--Slide%20Carousel-8A3FFC?style=for-the-badge&logo=instagram&logoColor=white)](https://www.canva.com/d/1u_kCoaQUS9YWCp) | [![Watch Aegis promo](https://img.shields.io/badge/Watch-Promo%20Video-8A3FFC?style=for-the-badge&logo=youtube&logoColor=white)](https://www.canva.com/V/VAHdvYpe85c) |
+
+[Explore all campaign materials](./marketing/README.md)
+
+> These are hosted Canva previews/editable designs. Please review the Persian copy and the app screenshots before reposting. The supplied screenshots show version 4.1; they should not be mistaken for screenshots of a newer release.
+
+---
 
 </div>
 
