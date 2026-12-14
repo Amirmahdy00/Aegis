@@ -42,7 +42,11 @@ Aegis does not promise perfect detection or uninterrupted protection. No automat
 
 ## Get Aegis
 
-The public project page is being prepared. Official installation information and the verified download link will be published here when the public release is ready.
+**Latest version: 4.6.3**
+
+[Download Aegis 4.6.3 (APK)](https://github.com/Amirmahdy00/GuardBlocker1/releases/download/4.6.3/app-release.apk) · [Release notes](https://github.com/Amirmahdy00/GuardBlocker1/releases/tag/4.6.3)
+
+**Download availability:** The APK is hosted in the original GuardBlocker1 repository, which is private. Public visitors may not be able to download it. For a public download, the APK must also be uploaded as a release asset in this Aegis repository.
 
 **Please avoid downloading APK files from unofficial sources.**
 
@@ -92,7 +96,9 @@ Aegis با توجه به حریم خصوصی طراحی شده است. عملک�
 
 **دریافت برنامه**
 
-لینک رسمی نصب پس از آماده شدن انتشار عمومی در همین صفحه قرار خواهد گرفت. لطفاً APK را از منابع غیررسمی دریافت نکنید.
+[دریافت Aegis نسخه 4.6.3 (APK)](https://github.com/Amirmahdy00/GuardBlocker1/releases/download/4.6.3/app-release.apk)
+
+توجه: فایل فعلاً در مخزن خصوصی GuardBlocker1 میزبانی می‌شود و ممکن است برای عموم قابل دانلود نباشد. برای دانلود عمومی باید APK در بخش Releases همین مخزن Aegis نیز منتشر شود. لطفاً APK را از منابع غیررسمی دریافت نکنید.
 
 **پشتیبانی**
 
